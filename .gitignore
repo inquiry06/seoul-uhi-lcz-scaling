@@ -1,0 +1,14 @@
+# Local data
+UHI_LCZ_Seoul_2025_summer.csv
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Keep only exported figures from the results directory
+results_lgbm_lcz_scaling/*
+!results_lgbm_lcz_scaling/
+!results_lgbm_lcz_scaling/*.png
